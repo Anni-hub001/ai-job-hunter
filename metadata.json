@@ -1,0 +1,6 @@
+{
+  "name": "AI JOB HUNTER",
+  "description": "Your Skills. Your Future. Your Next Opportunity. An AI-powered smart job search and career development platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
